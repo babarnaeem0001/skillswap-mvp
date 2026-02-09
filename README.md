@@ -11,11 +11,6 @@ SkillSwap is a React Native (Expo) mobile application prototype for a peer-to-pe
 - Profile screen showing user info, skills, and bio
 - Basic navigation between screens
 
-## Dummy Login Credentials
-
-- Email: `test@student.com`  
-- Password: `12345`
-
 ## Tech Stack
 
 - React Native
@@ -88,12 +83,10 @@ This project is created as part of Assignment 1 for Mobile App Development. It d
 * Basic React Native UI
 * Navigation between screens
 * Handling forms and lists
-* Using dummy data for an MVP
-* Following the SkillSwap SRS requirements (without backend integration)
+* Following the SkillSwap SRS requirements 
 
 ## Notes
 
-* No real backend or database is connected (dummy data only).
 * No payments or in-app messaging are included (as per SRS scope).
 * UML diagrams and SRS are included separately in the A1 folder.
 
